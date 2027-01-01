@@ -8,12 +8,12 @@ An AI-powered learning platform that provides intelligent conversations, interac
 
 ## ✨ Features
 
-- 🤖 AI Chat Assistant
-- 📊 Diagram Visualizer
-- 📝 AI Quizzes
-- 💬 Follow-up Questions
-- 🔐 Secure Authentication
-- 📱 Responsive Design
+-  AI Chat Assistant
+-  Diagram Visualizer
+-  AI Quizzes
+-  Follow-up Questions
+-  Secure Authentication
+-  Responsive Design
 
 ## 🛠️ Tech Stack
 
